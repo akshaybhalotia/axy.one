@@ -119,6 +119,7 @@ exclude:
   - LICENSE
   - CLAUDE.md
   - DESIGN.md
+  - TODO.md
   # restore Jekyll defaults that an explicit `exclude:` would otherwise drop
   - node_modules
   - gemfiles
